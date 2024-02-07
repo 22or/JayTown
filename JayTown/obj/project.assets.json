@@ -107,11 +107,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/user1/Projects/JayTown/JayTown/JayTown.csproj",
+      "projectUniqueName": "/home/user1/Desktop/RiderProjects/JayTown/JayTown/JayTown.csproj",
       "projectName": "JayTown",
-      "projectPath": "/home/user1/Projects/JayTown/JayTown/JayTown.csproj",
+      "projectPath": "/home/user1/Desktop/RiderProjects/JayTown/JayTown/JayTown.csproj",
       "packagesPath": "/home/user1/.nuget/packages/",
-      "outputPath": "/home/user1/Projects/JayTown/JayTown/obj/",
+      "outputPath": "/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/user1/.nuget/NuGet/NuGet.Config"

@@ -49,3 +49,57 @@
 /home/user1/Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.CopyComplete
 /home/user1/Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.genruntimeconfig.cache
 /home/user1/Projects/JayTown/JayTown/bin/Debug/net6.0/Content/Textures/HomeScreen/Lan.png
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/Content/Textures/HomeScreen/Lan.png
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/JayTown
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/JayTown.deps.json
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/JayTown.runtimeconfig.json
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/JayTown.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/ref/JayTown.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/JayTown.pdb
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/MonoGame.Framework.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/linux-x64/native/libSDL2-2.0.so.0
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/linux-x64/native/libopenal.so.1
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/osx/native/libSDL2.dylib
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/osx/native/libopenal.1.dylib
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x64/native/SDL2.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x64/native/soft_oal.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x86/native/SDL2.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x86/native/soft_oal.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.AssemblyReference.cache
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.GeneratedMSBuildEditorConfig.editorconfig
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.AssemblyInfoInputs.cache
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.AssemblyInfo.cs
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.CoreCompileInputs.cache
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.CopyComplete
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/ref/JayTown.dll
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.pdb
+/home/user1/Desktop/Rider Projects/JayTown/JayTown/obj/Debug/net6.0/JayTown.genruntimeconfig.cache
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/Content/Textures/HomeScreen/Lan.png
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/JayTown
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/JayTown.deps.json
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/JayTown.runtimeconfig.json
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/JayTown.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/ref/JayTown.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/JayTown.pdb
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/MonoGame.Framework.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/linux-x64/native/libSDL2-2.0.so.0
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/linux-x64/native/libopenal.so.1
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/osx/native/libSDL2.dylib
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/osx/native/libopenal.1.dylib
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x64/native/SDL2.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x64/native/soft_oal.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x86/native/SDL2.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/runtimes/win-x86/native/soft_oal.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.AssemblyReference.cache
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.GeneratedMSBuildEditorConfig.editorconfig
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.AssemblyInfoInputs.cache
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.AssemblyInfo.cs
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.CoreCompileInputs.cache
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.csproj.CopyComplete
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/ref/JayTown.dll
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.pdb
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/obj/Debug/net6.0/JayTown.genruntimeconfig.cache
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/Content/Textures/General/SolidColor.png
+/home/user1/Desktop/RiderProjects/JayTown/JayTown/bin/Debug/net6.0/Content/Textures/General/ClearScreen.png
